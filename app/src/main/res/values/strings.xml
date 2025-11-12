@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Wishlistapp</string>
+    <string name="update">Update Wish</string>
+    <string name="new_wish">Add New Wish</string>
+</resources>
